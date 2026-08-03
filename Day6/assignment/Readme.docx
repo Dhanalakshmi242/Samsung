@@ -1,0 +1,39 @@
+English Text
+
+↓
+
+Word Cloud
+
+Know frequent words
+
+↓
+
+NLP Pipeline
+
+Clean text
+
+↓
+
+Tokenizer
+
+Convert into numbers
+
+↓
+
+Limit Vocabulary
+
+Reduce memory
+
+↓
+
+Reverse Mapping
+
+Convert numbers back into words
+
+| Exercise | Concept             | Easy Memory Trick                                                             |
+| -------- | ------------------- | ----------------------------------------------------------------------------- |
+| **11**   | Word Cloud          | Shows the **most frequent words** visually.                                   |
+| **12**   | NLP Pipeline        | Cleans and prepares text before learning.                                     |
+| **13**   | Integer Encoding    | Converts **words → numbers**.                                                 |
+| **14**   | Limiting Vocabulary | Keeps only the **most common words** and replaces unknown words with `<OOV>`. |
+| **15**   | Reverse Mapping     | Converts **numbers → words**.                                                 |
